@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "GitBench"
+version = "1.0.0"
+description = "Small, fast, CLI-first Git workbench for the common loop across many local checkouts."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Sean Shaffer"}]
+keywords = ["git", "cli", "workbench"]
+
+[project.scripts]
+gitbench = "gitbench.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["gitbench*"]
